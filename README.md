@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# The Saar Studio
 
-## Getting Started
+### Artistry. Creativity. Thoughtful Gifting.
 
-First, run the development server:
+The Saar Studio is a creative art and gifting brand focused on bringing artistic ideas to life through thoughtfully handcrafted creations, original artwork and personalised gifts.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This repository contains the source code for the official website of The Saar Studio, developed to showcase its creative identity, artwork collections and offerings through a dedicated digital platform.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## About
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The Saar Studio brings together art, craftsmanship and meaningful gifting. With an emphasis on originality, creative expression and attention to detail, the studio explores different artistic forms to create pieces that are personal, distinctive and thoughtfully designed.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Website Highlights
 
-## Learn More
+- **Art Portfolio:** A curated showcase of original artwork and creative explorations.
+- **Creative Collections:** Handmade and customised artistic creations.
+- **Personalised Gifting:** Thoughtfully designed gifts for individual preferences and occasions.
+- **Artwork Enquiries:** A platform for purchase enquiries, commissions and collaborations.
+- **Brand Identity:** A digital space reflecting the studio's creative vision and aesthetic.
 
-To learn more about Next.js, take a look at the following resources:
+## Technology Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+*Technologies used in the development of this website:*
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Frontend: [Add framework / technology]
+- Styling: [Add styling technology]
+- Hosting: Netlify
+- Version Control: Git & GitHub
+- Domain: thesaarstudio.com
 
-## Deploy on Vercel
+## Live Website
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+[**www.thesaarstudio.com**](https://www.thesaarstudio.com/)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Connect With Us
+
+- Instagram: [@TheSaarStudio](https://www.instagram.com/TheSaarStudio/)
+- Website: [thesaarstudio.com](https://www.thesaarstudio.com/)
+
+## Project Information
+
+This repository maintains the development source code and updates for The Saar Studio's official website.
+
+---
+
+**The Saar Studio**  
+*An expression of art, creativity and thoughtful craftsmanship.*
